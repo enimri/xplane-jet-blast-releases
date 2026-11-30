@@ -1,6 +1,41 @@
 {
-  "date": "2026-11-23",
+  "date": "2026-11-30",
   "releases": [
+    {
+      "downloads": 1,
+      "published": "2026-11-24T13:47:33Z",
+      "tag": "v1.9.1"
+    },
+    {
+      "downloads": 2,
+      "published": "2026-11-24T04:57:39Z",
+      "tag": "v1.9.0"
+    },
+    {
+      "downloads": 1,
+      "published": "2026-11-24T04:32:11Z",
+      "tag": "v1.9.0-beta5"
+    },
+    {
+      "downloads": 1,
+      "published": "2026-11-24T04:24:05Z",
+      "tag": "v1.9.0-beta4"
+    },
+    {
+      "downloads": 1,
+      "published": "2026-11-24T04:05:59Z",
+      "tag": "v1.9.0-beta3"
+    },
+    {
+      "downloads": 1,
+      "published": "2026-11-24T03:40:35Z",
+      "tag": "v1.9.0-beta2"
+    },
+    {
+      "downloads": 1,
+      "published": "2026-11-24T03:26:56Z",
+      "tag": "v1.9.0-beta1"
+    },
     {
       "downloads": 1,
       "published": "2026-11-21T16:07:44Z",
