@@ -2,6 +2,9 @@
 # One [version] section per release, newest first, "- " for each point.
 # Keep points short: they are word-wrapped in a small window.
 
+[1.9.5]
+- One-click updates on Windows: when a new version is out, click Install update in Settings (or in the Jet Blast menu). Jet Blast downloads the installer, checks it, and installs the update as soon as you quit X-Plane. On Mac and Linux the button opens the download page.
+
 [1.9.4]
 - The menu has one bug report item now: Send bug report. It opens the filled-in form in your browser and also copies the report, so you can still paste it into a forum reply or Discord. "Copy bug report" is gone.
 

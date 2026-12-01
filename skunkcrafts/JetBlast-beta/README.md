@@ -100,6 +100,8 @@ If [LiveTraffic](https://forums.x-plane.org/files/file/49749-livetraffic/) is ru
 The debug window marks these aircraft with **LT**. No setup is needed; turn it off with *Use LiveTraffic flight phase* in Settings. Online-network traffic (VATSIM/IVAO) doesn't publish flight phases, so it keeps the motion-based estimate.
 
 ## Updates
+**From inside X-Plane (Windows):** when an update is out, the menu says *Jet Blast (update available)*. Click **Install update** in Settings (or *Install update...* in the Jet Blast menu): Jet Blast downloads the installer from GitHub, checks it against GitHub's checksum, and installs the update as soon as you quit X-Plane. Your settings are kept. On Mac and Linux the button opens the download page.
+
 **With SkunkCrafts Updater (easiest):** if you use the [SkunkCrafts Updater](https://forums.x-plane.org/files/file/76763-skunkcrafts-updater/) plugin, Jet Blast appears in its list automatically from v1.3.2 on. Click update there and it fetches the new version for you. Your `jetblast.ini` and `jetblast_types.csv` are never overwritten. If you installed an older version, install v1.3.2 or newer by hand once; after that SkunkCrafts takes over.
 
 **Your settings are backed up.** Jet Blast keeps a copy of `jetblast.ini`, `jetblast_profiles.ini` (settings per aircraft) and `jetblast_types.csv` in `X-Plane 12/Output/preferences/JetBlast/`. If an update or a fresh install removes them from the plugin folder, Jet Blast puts them back at the next start and tells you so. To start over with default settings, use the presets in Settings, or delete the file in both places.
