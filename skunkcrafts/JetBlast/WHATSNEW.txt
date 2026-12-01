@@ -2,6 +2,9 @@
 # One [version] section per release, newest first, "- " for each point.
 # Keep points short: they are word-wrapped in a small window.
 
+[1.9.4]
+- The menu has one bug report item now: Send bug report. It opens the filled-in form in your browser and also copies the report, so you can still paste it into a forum reply or Discord. "Copy bug report" is gone.
+
 [1.9.3]
 - Windows installer: JetBlast-vX.Y.Z-setup.exe finds your X-Plane 12 (Steam too), installs Jet Blast into its plugins folder and adds an uninstaller. The zip still works as before, and is the way to install on Mac and Linux.
 

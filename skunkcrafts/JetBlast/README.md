@@ -166,7 +166,7 @@ These six match to within about 1 %. All other jets use a curve fitted to these 
 ## Problems or ideas?
 Right after the problem happens, choose **Plugins ▸ Jet Blast ▸ Send bug report...** (or *Send bug report* in Settings). Your browser opens the **[bug report form](https://github.com/enimri/xplane-jet-blast-releases/issues/new?template=bug_report.yml)** with the report and your computer type already filled in: describe what happened and press **Submit**. You need a free GitHub account. You can also reply in the forum thread instead.
 
-The report contains your Jet Blast version and settings, your aircraft type, the traffic around you, your strongest blast encounters and recent Jet Blast log lines. It never includes your name, account, location or files. It's also saved as `jetblast_bugreport.txt` in the plugin folder and copied to the clipboard (*Copy bug report* does only that).
+The report contains your Jet Blast version and settings, your aircraft type, the traffic around you, your strongest blast encounters and recent Jet Blast log lines. It never includes your name, account, location or files. It's also saved as `jetblast_bugreport.txt` in the plugin folder and copied to the clipboard, so if the browser doesn't open you can paste it into the form, a forum reply or Discord.
 
 ## License
 Freeware: free to download and use, closed source. Official downloads: this GitHub page and x-plane.to (uploaded by enimri). Jet Blast works with VATSIM, IVAO and LiveTraffic traffic but is not affiliated with or endorsed by them. See [LICENSE.txt](LICENSE.txt). Jet Blast includes LiveTraffic's LTAPI (MIT licence); see `THIRD_PARTY_NOTICES.txt`.
