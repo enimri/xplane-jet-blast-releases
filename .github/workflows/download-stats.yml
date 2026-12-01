@@ -24,7 +24,7 @@ jobs:
       COVER: https://raw.githubusercontent.com/${{ github.repository }}/main/images/jetblast-cover.png
       LATEST: https://github.com/${{ github.repository }}/releases/latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Collect download counts
         run: |

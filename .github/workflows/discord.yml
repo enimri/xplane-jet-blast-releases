@@ -39,7 +39,7 @@ jobs:
       LATEST: https://github.com/${{ github.repository }}/releases/latest
       COLOR: "16106496" # signage yellow #F5C400
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Check the webhook secret
         run: |
