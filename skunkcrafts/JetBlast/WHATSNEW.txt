@@ -2,6 +2,10 @@
 # One [version] section per release, newest first, "- " for each point.
 # Keep points short: they are word-wrapped in a small window.
 
+[1.9.2]
+- Your settings are backed up: Jet Blast keeps a copy of jetblast.ini, your settings per aircraft and jetblast_types.csv in X-Plane 12/Output/preferences/JetBlast, and puts them back if an update or a fresh install removes them. You'll see a note when that happens.
+- The download no longer contains jetblast.ini or jetblast_types.csv, so unzipping a new version over your install can't replace your settings. Jet Blast writes both files on its first start.
+
 [1.9.1]
 - Fixed: updating with SkunkCrafts Updater could delete your settings (jetblast.ini) and your own aircraft types (jetblast_types.csv). Updates now leave both files alone. If yours were deleted, Jet Blast runs on default settings and puts back an empty jetblast_types.csv; set your options again in Settings.
 

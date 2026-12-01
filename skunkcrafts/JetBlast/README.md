@@ -32,10 +32,8 @@ Jet Blast is published by its author, **enimri**, on GitHub (this page) and on *
    plugins/JetBlast/win_x64/JetBlast.xpl   (Windows)
    plugins/JetBlast/mac_x64/JetBlast.xpl   (macOS, Intel and Apple Silicon)
    plugins/JetBlast/lin_x64/JetBlast.xpl   (Linux)
-   plugins/JetBlast/jetblast.ini
-   plugins/JetBlast/jetblast_types.csv
    ```
-   X-Plane picks the right one for your system automatically.
+   X-Plane picks the right one for your system automatically. On its first start Jet Blast writes `jetblast.ini` (settings) and `jetblast_types.csv` (your own aircraft types) next to them.
 3. Start X-Plane 12. The menu is **Plugins ▸ Jet Blast**.
 
 Requirements: X-Plane 12 on Windows 64-bit, macOS 11 or newer, or 64-bit Linux. Nothing else needs installing.
@@ -99,6 +97,8 @@ The debug window marks these aircraft with **LT**. No setup is needed; turn it o
 
 ## Updates
 **With SkunkCrafts Updater (easiest):** if you use the [SkunkCrafts Updater](https://forums.x-plane.org/files/file/76763-skunkcrafts-updater/) plugin, Jet Blast appears in its list automatically from v1.3.2 on. Click update there and it fetches the new version for you. Your `jetblast.ini` and `jetblast_types.csv` are never overwritten. If you installed an older version, install v1.3.2 or newer by hand once; after that SkunkCrafts takes over.
+
+**Your settings are backed up.** Jet Blast keeps a copy of `jetblast.ini`, `jetblast_profiles.ini` (settings per aircraft) and `jetblast_types.csv` in `X-Plane 12/Output/preferences/JetBlast/`. If an update or a fresh install removes them from the plugin folder, Jet Blast puts them back at the next start and tells you so. To start over with default settings, use the presets in Settings, or delete the file in both places.
 
 **After an update**, a small *What's new* window opens once, a few seconds after X-Plane starts, listing what changed. Reopen it any time with **Plugins ▸ Jet Blast ▸ What's new**.
 
