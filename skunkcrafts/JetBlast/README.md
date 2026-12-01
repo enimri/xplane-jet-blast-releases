@@ -26,6 +26,10 @@ Jet Blast is published by its author, **enimri**, on GitHub (this page) and on *
 - Settings window inside X-Plane, a bug report that fills in the GitHub form for you, and an update check.
 
 ## Install
+**Windows, the easy way:** download `JetBlast-vX.Y.Z-setup.exe` from [Releases](https://github.com/enimri/xplane-jet-blast-releases/releases) and run it. It finds your X-Plane 12 (Steam included; pick one if you have several), installs Jet Blast into its plugins folder and adds an uninstaller under Windows *Apps*. Windows may say *Windows protected your PC* because the installer isn't signed: click **More info ▸ Run anyway**. If X-Plane is in `Program Files`, right-click the installer and choose *Run as administrator*. To update, run the newer installer.
+
+**By hand (Windows, Mac, Linux):**
+
 1. Download `JetBlast-vX.Y.Z.zip` from [Releases](https://github.com/enimri/xplane-jet-blast-releases/releases).
 2. Unzip it into `X-Plane 12/Resources/plugins/`, so you get:
    ```

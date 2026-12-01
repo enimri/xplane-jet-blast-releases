@@ -2,6 +2,9 @@
 # One [version] section per release, newest first, "- " for each point.
 # Keep points short: they are word-wrapped in a small window.
 
+[1.9.3]
+- Windows installer: JetBlast-vX.Y.Z-setup.exe finds your X-Plane 12 (Steam too), installs Jet Blast into its plugins folder and adds an uninstaller. The zip still works as before, and is the way to install on Mac and Linux.
+
 [1.9.2]
 - Your settings are backed up: Jet Blast keeps a copy of jetblast.ini, your settings per aircraft and jetblast_types.csv in X-Plane 12/Output/preferences/JetBlast, and puts them back if an update or a fresh install removes them. You'll see a note when that happens.
 - The download no longer contains jetblast.ini or jetblast_types.csv, so unzipping a new version over your install can't replace your settings. Jet Blast writes both files on its first start.
