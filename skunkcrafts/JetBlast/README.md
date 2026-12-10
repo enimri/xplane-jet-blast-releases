@@ -20,6 +20,7 @@ Jet Blast is published by its author, **enimri**, on GitHub (this page) and on *
 - **Jet blast warning:** X-Plane's voice says "Caution, jet blast" and a banner names the aircraft and where the blast comes from ("42 kt from 7 o'clock") when strong blast reaches you.
 - **VR:** all Jet Blast windows open inside your headset.
 - **Helicopter downwash:** hovering, landing and departing helicopters blow you around with their rotor wash, from a gentle R44 to a Mi-26 hurricane.
+- **Wake turbulence:** airborne traffic leaves wingtip vortices that roll and bump you if you fly too close behind or below it, on approach and after take-off. They sink, drift with the wind and die away after a minute or two.
 - Blast that hugs the ground, with random gusts, and bends downwind in a crosswind.
 - **Near-miss log:** your strongest blast encounters (peak speed, push in g, source, nearest airport) in the debug window and the bug report, and saved to `jetblast_blastlog.csv`.
 - Debug window listing every aircraft blowing on you, with its estimated thrust and the blast speed in knots, and where the blast at you comes from ("18 kt from NW").
@@ -87,6 +88,7 @@ You can also edit `jetblast.ini` directly, then choose **Plugins ▸ Jet Blast �
 | `user_span_m`, `user_length_m` | Your aircraft size if auto-detection is wrong (0 = auto, ini file only) |
 | `check_updates` | Check for a newer Jet Blast version when X-Plane starts |
 | `heli_downwash` | Helicopters push you with their rotor downwash (1 = on) |
+| `wake_turbulence`, `wake_strength` | Wake vortices of airborne traffic on/off, and their strength (1.0 = calibrated) |
 | `use_livetraffic` | Use LiveTraffic's flight phase for its aircraft (1 = on) |
 | `auto_event`, `auto_event_count` | Auto Event mode on/off, and how many aircraft within 2 km count as a crowd (15) |
 
@@ -158,7 +160,7 @@ Blast reach for jets is calibrated against the distances behind the tail at whic
 | MD-11 | 65 m | 160 m | 564 m |
 | A380 | 45 m | 88 m | 429 m |
 
-These six match to within about 1 %. All other jets use a curve fitted to these six by total thrust, so expect roughly ±30–50 % for them. Helicopter downwash uses rotor momentum theory: hovering, a Black Hawk gives about 30 kt one rotor width away and about 17 kt at 50 m, in line with published rotorwash surveys. Propeller wash is not calibrated (there's no equivalent published table), and the aircraft dimensions and thrust figures are rounded public values. Thrust is still estimated from how each aircraft moves, so real-world accuracy also depends on that guess.
+These six match to within about 1 %. All other jets use a curve fitted to these six by total thrust, so expect roughly ±30–50 % for them. Helicopter downwash uses rotor momentum theory: hovering, a Black Hawk gives about 30 kt one rotor width away and about 17 kt at 50 m, in line with published rotorwash surveys. Wake turbulence uses the classic vortex-pair model: circulation from the generator's weight, speed and span, vortices sinking at about 2 m/s behind a 777, levelling off and spreading apart near the ground, and decaying after about two of their own time scales (a minute or two). Behind a 777 on approach, an A320 that flies into a vortex core 3 NM back is rolled harder than full aileron can stop, as in real encounters; on the glide path 5 NM back it passes well above the wake. Propeller wash is not calibrated (there's no equivalent published table), and the aircraft dimensions and thrust figures are rounded public values. Thrust is still estimated from how each aircraft moves, so real-world accuracy also depends on that guess.
 
 ## Known limitations
 - Networks don't send engine data, so thrust is estimated from motion. A static run-up on the brakes isn't detected unless the traffic source sends throttle data.
