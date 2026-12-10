@@ -3,7 +3,8 @@ name: Weekly download stats
 # Every Monday 09:00 UTC: posts Jet Blast's GitHub download counts to the
 # Discord channel (secret DISCORD_WEBHOOK) and saves a snapshot in
 # stats/downloads.json so next week's post can show the change. Each release
-# has its total (downloads) and the zip and Windows installer counts.
+# has its total (downloads), the zip count and the installer count (Windows,
+# macOS and Linux installers together).
 # Counts are GitHub release downloads only; SkunkCrafts Updater and
 # x-plane.to downloads are not included (they publish no counts).
 
@@ -31,7 +32,7 @@ jobs:
         run: |
           set -euo pipefail
           gh api "repos/$REPO/releases?per_page=100" \
-            --jq '[.[] | select(.draft | not) | {tag: .tag_name, published: .published_at, downloads: ([.assets[].download_count] | add // 0), zip: ([.assets[] | select(.name | endswith(".zip")) | .download_count] | add // 0), installer: ([.assets[] | select(.name | endswith("-setup.exe")) | .download_count] | add // 0)}]' > now.json
+            --jq '[.[] | select(.draft | not) | {tag: .tag_name, published: .published_at, downloads: ([.assets[].download_count] | add // 0), zip: ([.assets[] | select(.name | endswith(".zip")) | .download_count] | add // 0), installer: ([.assets[] | select(.name | test("-setup\\.exe$|-mac\\.pkg$|-linux\\.sh$")) | .download_count] | add // 0)}]' > now.json
           if [ -f stats/downloads.json ]; then cp stats/downloads.json prev.json; else echo '{"date": null, "releases": []}' > prev.json; fi
           cat now.json
 
