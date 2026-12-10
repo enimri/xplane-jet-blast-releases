@@ -29,6 +29,16 @@ Jet Blast is published by its author, **enimri**, on GitHub (this page) and on *
 ## Install
 **Windows, the easy way:** download `JetBlast-vX.Y.Z-setup.exe` from [Releases](https://github.com/enimri/xplane-jet-blast-releases/releases) and run it. It finds your X-Plane 12 (Steam included; pick one if you have several), installs Jet Blast into its plugins folder and adds an uninstaller under Windows *Apps*. Windows may say *Windows protected your PC* because the installer isn't signed: click **More info ▸ Run anyway**. If X-Plane is in `Program Files`, right-click the installer and choose *Run as administrator*. To update, run the newer installer.
 
+**macOS, the easy way:** quit X-Plane, download `JetBlast-vX.Y.Z-mac.pkg` and open it. It installs Jet Blast into the X-Plane 12 you started last (it reads where from X-Plane's own preferences; Steam included) and clears macOS's download flag, so X-Plane loads the plugin straight away. The package isn't signed by Apple, so the first time macOS says it can't be opened: go to **System Settings ▸ Privacy & Security**, click **Open Anyway** next to the Jet Blast message and open it again. Installer asks for your Mac password because it installs from the system. To remove Jet Blast, delete `X-Plane 12/Resources/plugins/JetBlast`. With several X-Plane 12 installs, start the one you want once before installing, or use the zip.
+
+**Linux, the easy way:** quit X-Plane, download `JetBlast-vX.Y.Z-linux.sh` and run it in a terminal:
+```
+sh JetBlast-vX.Y.Z-linux.sh
+```
+It finds your X-Plane 12 (asks which one if you have several), and installs Jet Blast into its plugins folder. Options: `--dir "/path/to/X-Plane 12"` to choose the folder, `--uninstall` to remove Jet Blast, `--yes` to skip the questions.
+
+All three installers keep your settings.
+
 **By hand (Windows, Mac, Linux):**
 
 1. Download `JetBlast-vX.Y.Z.zip` from [Releases](https://github.com/enimri/xplane-jet-blast-releases/releases).
@@ -43,7 +53,7 @@ Jet Blast is published by its author, **enimri**, on GitHub (this page) and on *
 
 Requirements: X-Plane 12 on Windows 64-bit, macOS 11 or newer, or 64-bit Linux. Nothing else needs installing.
 
-**macOS:** the plugin isn't signed with a paid Apple certificate, so macOS may block it the first time. If X-Plane says the plugin couldn't load, open Terminal and run this once (adjust the path to your X-Plane folder):
+**macOS, installed from the zip:** the plugin isn't signed with a paid Apple certificate, so macOS may block it the first time (the macOS installer avoids this). If X-Plane says the plugin couldn't load, open Terminal and run this once (adjust the path to your X-Plane folder):
 ```
 xattr -dr com.apple.quarantine "/Applications/X-Plane 12/Resources/plugins/JetBlast"
 ```
