@@ -1,9 +1,9 @@
 BETA-PRACTICE-MODE.txt|1999
 LICENSE.txt|1394
-README.md|16973
+README.md|17206
 THIRD_PARTY_NOTICES.txt|1293
-WHATSNEW.txt|6011
+WHATSNEW.txt|6306
 jetblast_typedb.csv|26225
-lin_x64/JetBlast.xpl|2763704
-mac_x64/JetBlast.xpl|1116016
-win_x64/JetBlast.xpl|823296
+lin_x64/JetBlast.xpl|2796872
+mac_x64/JetBlast.xpl|1170144
+win_x64/JetBlast.xpl|824320
