@@ -2,6 +2,9 @@
 # One [version] section per release, newest first, "- " for each point.
 # Keep points short: they are word-wrapped in a small window.
 
+[1.9.7]
+- Installers for macOS and Linux. Mac: open JetBlast-vX.Y.Z-mac.pkg; it installs into the X-Plane 12 you started last and clears macOS's download flag, so the plugin loads without Terminal commands. Linux: run sh JetBlast-vX.Y.Z-linux.sh; it finds X-Plane 12 and asks which one if you have several. Both keep your settings. The zip still works everywhere.
+
 [1.9.6]
 - Wake turbulence: airborne traffic leaves wingtip vortices behind it. Fly too close behind or below a heavy on approach or after take-off and they roll and bump you; at normal spacing on the glide path you stay clear. The vortices sink, drift with the wind, spread out near the ground and die away after a minute or two.
 - Settings has a new Wake turbulence section: switch it off, or set its strength (1.0 = calibrated physics). The debug window marks wake with WAKE.
