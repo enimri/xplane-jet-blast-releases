@@ -2,6 +2,9 @@
 # One [version] section per release, newest first, "- " for each point.
 # Keep points short: they are word-wrapped in a small window.
 
+[1.9.8]
+- One-click updates on Mac and Linux too: when a new version is out, click Install update in Settings (or in the Jet Blast menu). Jet Blast downloads it, checks it against GitHub's checksum and updates itself as soon as you quit X-Plane. No password needed, and your settings are kept.
+
 [1.9.7]
 - Installers for macOS and Linux. Mac: open JetBlast-vX.Y.Z-mac.pkg; it installs into the X-Plane 12 you started last and clears macOS's download flag, so the plugin loads without Terminal commands. Linux: run sh JetBlast-vX.Y.Z-linux.sh; it finds X-Plane 12 and asks which one if you have several. Both keep your settings. The zip still works everywhere.
 
