@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "releases": [
     {
-      "downloads": 36,
-      "installer": 32,
+      "downloads": 43,
+      "installer": 38,
       "published": "2026-12-10T11:36:37Z",
       "tag": "v1.9.8",
-      "zip": 4
+      "zip": 5
     },
     {
       "downloads": 4,
