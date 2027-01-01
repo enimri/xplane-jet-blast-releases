@@ -159,7 +159,6 @@ These six match to within about 1 %. All other jets use a curve fitted to these 
 ## Known limitations
 - Networks don't send engine data, so thrust is estimated from motion. A static run-up on the brakes isn't detected unless the traffic source sends throttle data.
 - Blast affects your aircraft only. Other traffic isn't pushed.
-- The macOS and Linux versions are new and have only been build-tested so far. Reports from Mac and Linux users are especially welcome.
 
 ## Problems or ideas?
 Right after the problem happens, choose **Plugins ▸ Jet Blast ▸ Send bug report...** (or *Send bug report* in Settings). Your browser opens the **[bug report form](https://github.com/enimri/xplane-jet-blast-releases/issues/new?template=bug_report.yml)** with the report and your computer type already filled in: describe what happened and press **Submit**. You need a free GitHub account. You can also reply in the forum thread instead.
