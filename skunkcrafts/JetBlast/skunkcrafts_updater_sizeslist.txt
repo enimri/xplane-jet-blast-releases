@@ -1,7 +1,7 @@
 LICENSE.txt|1394
-README.md|17206
+README.md|17070
 THIRD_PARTY_NOTICES.txt|1293
-WHATSNEW.txt|6306
+WHATSNEW.txt|6427
 jetblast_typedb.csv|26225
 lin_x64/JetBlast.xpl|2782664
 mac_x64/JetBlast.xpl|1135728
